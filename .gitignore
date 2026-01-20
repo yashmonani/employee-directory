@@ -1,0 +1,5 @@
+vendor/
+db-config.php
+.DS_Store
+*.pem
+.index.php.swp
