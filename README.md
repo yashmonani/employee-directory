@@ -10,7 +10,7 @@ A resilient, 3-tier web application deployed on AWS using **EC2**, **RDS (MySQL)
 * **Frontend/Backend:** PHP 8.1 + Apache (Running on Amazon Linux 2023 / RHEL 9).
 * **Database:** AWS RDS (MySQL) for structured employee data (Name, Dept, Salary).
 * **Storage:** AWS S3 for unstructured data (Employee Profile Photos).
-* **Disaster Recovery:** Automated AWS Backup plan that snapshots the RDS instance in `us-east-1` and copies it to `us-west-1` (Cross-Region).
+* **Disaster Recovery:** Automated AWS Backup plan that snapshots the RDS instance in ap-south-1` and copies it to `ap-south-2` (Cross-Region).
 
 ## 🌟 Key Features
 * **Hybrid Storage:** Separates hot data (DB) from cold media (S3) for cost optimization.
@@ -27,7 +27,7 @@ A resilient, 3-tier web application deployed on AWS using **EC2**, **RDS (MySQL)
 ## 🚀 How to Run (Docker)
 1. **Clone the repo:**
    ```bash
-   git clone [https://github.com/YOUR_USERNAME/employee-directory.git](https://github.com/YOUR_USERNAME/employee-directory.git)
+   git clone https://github.com/yashmonani/employee-directory.git
    cd employee-directory
    ```
 2. **Configure Database:**
