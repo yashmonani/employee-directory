@@ -1,4 +1,11 @@
 <?php
+/**
+ * Employee Directory Application
+ * A cloud-native application that stores structured employee data in RDS (MySQL)
+ * and offloads static assets (profile images) to S3 for cost optimization.
+ * Author: [Yashraj Monani]
+ * Stack: PHP 8.1, AWS SDK, MySQL
+ */
 require 'db-config.php';
 require 'vendor/autoload.php';
 
@@ -6,8 +13,8 @@ use Aws\S3\S3Client;
 use Aws\Exception\AwsException;
 
 // CONFIG
-$bucketName = 'employee-directory-assets-ym02'; 
-$region = 'ap-south-1'; 
+$bucketName = 'BUCKET_NAME'; 
+$region = '_REGION'; 
 
 // HANDLE FORM SUBMISSION
 $message = "";
